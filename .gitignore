@@ -1,0 +1,13 @@
+# .NET
+backend/**/bin/
+backend/**/obj/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.vs/
+*.suo
+*.user
+Thumbs.db
